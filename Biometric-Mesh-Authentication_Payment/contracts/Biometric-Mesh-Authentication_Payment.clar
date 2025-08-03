@@ -161,7 +161,6 @@
         true
     )
 )
-
 ;; Get network statistics
 (define-read-only (get-network-stats)
     (ok {
