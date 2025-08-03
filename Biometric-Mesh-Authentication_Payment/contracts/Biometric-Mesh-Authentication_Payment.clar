@@ -154,7 +154,6 @@
         false
     )
 )
-
 ;; Check if session is expired (using current counter value without incrementing)
 (define-read-only (is-session-expired (session-id uint))
     (match (map-get? auth-sessions { session-id: session-id })
