@@ -380,7 +380,6 @@
         )
     )
 )
-
 ;; Record trust relationship between nodes
 (define-public (record-node-interaction
     (node-a principal)
