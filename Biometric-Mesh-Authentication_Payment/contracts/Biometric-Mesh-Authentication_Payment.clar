@@ -202,7 +202,6 @@
         (ok user)
     )
 )
-
 ;; Register a mesh network node
 (define-public (register-mesh-node 
     (public-key (buff 33))
