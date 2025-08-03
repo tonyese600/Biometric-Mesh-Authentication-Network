@@ -332,7 +332,6 @@
         )
     )
 )
-
 ;; Update biometric template (re-enrollment)
 (define-public (update-biometric-template 
     (new-biometric-hash (buff 32))
