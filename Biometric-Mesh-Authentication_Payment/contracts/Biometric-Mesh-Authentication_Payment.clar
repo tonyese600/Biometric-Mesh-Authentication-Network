@@ -136,7 +136,6 @@
         false
     )
 )
-
 ;; Get session status
 (define-read-only (get-session-status (session-id uint))
     (map-get? auth-sessions { session-id: session-id })
