@@ -81,7 +81,6 @@
         valid-until: uint
     }
 )
-
 ;; Trust relationships between nodes
 (define-map node-trust-matrix
     { node-a: principal, node-b: principal }
