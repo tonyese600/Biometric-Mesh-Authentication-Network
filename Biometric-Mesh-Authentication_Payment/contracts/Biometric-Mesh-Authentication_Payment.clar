@@ -71,7 +71,6 @@
         signature: (buff 65)
     }
 )
-
 ;; Biometric matching results cache
 (define-map biometric-matches
     { user-id: principal, challenge-hash: (buff 32) }
