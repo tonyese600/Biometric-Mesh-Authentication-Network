@@ -309,7 +309,6 @@
         )
     )
 )
-
 ;; Finalize authentication based on network consensus
 (define-public (finalize-authentication (session-id uint))
     (let ((current-time (get-current-time)))
