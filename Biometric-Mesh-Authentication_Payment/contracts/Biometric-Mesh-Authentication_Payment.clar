@@ -359,7 +359,6 @@
         )
     )
 )
-
 ;; Update node trust score based on performance
 (define-public (update-node-trust 
     (node-id principal)
