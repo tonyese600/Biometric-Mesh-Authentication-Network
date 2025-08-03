@@ -261,7 +261,6 @@
         (ok session-id)
     )
 )
-
 ;; Submit biometric verification from mesh node
 (define-public (submit-biometric-verification
     (session-id uint)
