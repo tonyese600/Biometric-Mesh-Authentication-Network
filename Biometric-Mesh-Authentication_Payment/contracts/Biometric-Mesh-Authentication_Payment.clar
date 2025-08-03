@@ -231,7 +231,6 @@
         (ok node)
     )
 )
-
 ;; Initiate authentication session
 (define-public (initiate-auth-session 
     (challenge-hash (buff 32))
